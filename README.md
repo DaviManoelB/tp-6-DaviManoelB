@@ -11,14 +11,14 @@ Foi enviada uma mensagem no canvas para o professor Rommel em relação a falta 
 
 ## Prints requisições no Postman
 
-![testeDelete](public/assets/testeDelete.png)
-![testeGET](public/assets/testeGET.png)
-![testePOST](public/assets/testePOST.png)
-![testePUT](public/assets/testePUT.png)
+![testeDelete](public/assetes/images/testeDelete.png)
+![testeGET](public/assetes/images/testeGET.png)
+![testePOST](public/assetes/images/testePOST.png)
+![testePUT](public/assetes/images/testePUT.png)
 
 ## Print requisições pela tela cadastro_album
 
-![testePOSTsite](public/assets/testePOSTsite.png)
-!testeXHRCRUD](public/assets/testeXHRCRUD.png)
+![testePOSTsite](public/assetes/images/testePOSTsite.png)
+!testeXHRCRUD](public/assetes/images/testeXHRCRUD.png)
 
 
