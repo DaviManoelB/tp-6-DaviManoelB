@@ -19,6 +19,6 @@ Foi enviada uma mensagem no canvas para o professor Rommel em relação a falta 
 ## Print requisições pela tela cadastro_album
 
 ![testePOSTsite](public/assets/images/testePOSTsite.png)
-![testeXHRCRUD](public/assetes/images/testeXHRCRUD.png)
+![testeXHRCRUD](public/assets/images/testeXHRCRUD.png)
 
 
